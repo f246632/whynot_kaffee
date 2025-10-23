@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="WhyNot Kaffee - A unique coffee experience in Berlin with authentic Vietnamese-inspired coffee and food. Located at Pohlstraße 74, 10785 Berlin.">
+    <meta name="keywords" content="cafe, coffee, Berlin, Vietnamese coffee, Tiergarten, breakfast, brunch, specialty coffee">
+    <title>WhyNot Kaffee | Authentic Vietnamese Coffee in Berlin</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <a href="#home" class="logo">WhyNot Kaffee</a>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#menu" class="nav-link">Menu</a></li>
+                    <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-slider">
+            <div class="hero-slide active">
+                <img src="images/hero/by_owner_1.jpg" alt="WhyNot Kaffee exterior">
+            </div>
+            <div class="hero-slide">
+                <img src="images/hero/vibe_1.jpg" alt="WhyNot Kaffee interior">
+            </div>
+            <div class="hero-slide">
+                <img src="images/hero/vibe_6.jpg" alt="WhyNot Kaffee atmosphere">
+            </div>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">WhyNot Kaffee</h1>
+            <p class="hero-subtitle">Where Vietnamese Tradition Meets Berlin Charm</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary">Explore Menu</a>
+                <a href="#contact" class="btn btn-secondary">Visit Us</a>
+            </div>
+        </div>
+        <div class="hero-controls">
+            <button class="hero-prev" aria-label="Previous slide">&lt;</button>
+            <button class="hero-next" aria-label="Next slide">&gt;</button>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">Welcome to WhyNot Kaffee</h2>
+                    <p class="section-subtitle">A Unique Coffee Experience</p>
+                    <p>Located in the heart of Berlin's Tiergarten district, WhyNot Kaffee offers more than just coffee – we provide an experience inspired by authentic Vietnamese coffee traditions. Our cozy, plant-filled space feels like visiting a friend's home, complete with pink tables, vintage decor, and warm hospitality.</p>
+                    <p>We pride ourselves on our innovative menu featuring Vietnamese-inspired dishes alongside classic cafe favorites. From our signature dark chocolate pancakes to kimchi chicken rice bowls, every item is crafted with care and creativity.</p>
+                    <div class="about-features">
+                        <div class="feature">
+                            <h3>Cozy Atmosphere</h3>
+                            <p>Intimate seating with lush greenery and vintage charm</p>
+                        </div>
+                        <div class="feature">
+                            <h3>Authentic Flavors</h3>
+                            <p>Vietnamese-inspired coffee and cuisine</p>
+                        </div>
+                        <div class="feature">
+                            <h3>Friendly Service</h3>
+                            <p>Warm hospitality that makes you feel at home</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="images/gallery/vibe_1.jpg" alt="WhyNot Kaffee interior atmosphere">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Highlights Section -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <h2 class="section-title">Our Specialties</h2>
+            <p class="section-subtitle">Discover our signature offerings</p>
+
+            <div class="menu-categories">
+                <button class="category-btn active" data-category="all">All</button>
+                <button class="category-btn" data-category="coffee">Coffee</button>
+                <button class="category-btn" data-category="food">Food</button>
+                <button class="category-btn" data-category="breakfast">Breakfast</button>
+            </div>
+
+            <div class="menu-grid">
+                <div class="menu-item" data-category="coffee">
+                    <div class="menu-item-image">
+                        <img src="images/menu/coffee_1.jpg" alt="Vietnamese Coffee">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Vietnamese Coffee</h3>
+                        <p>Authentic Vietnamese-style coffee, rich and aromatic</p>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="coffee">
+                    <div class="menu-item-image">
+                        <img src="images/menu/latte_2.jpg" alt="Latte Art">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Specialty Lattes</h3>
+                        <p>Handcrafted lattes with beautiful art</p>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="coffee">
+                    <div class="menu-item-image">
+                        <img src="images/menu/matcha_1.jpg" alt="Matcha Latte">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Matcha Latte</h3>
+                        <p>Premium Japanese matcha, smooth and creamy</p>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="coffee">
+                    <div class="menu-item-image">
+                        <img src="images/menu/iced_coffee_1.jpg" alt="Iced Coffee">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Iced Coffee</h3>
+                        <p>Refreshing cold brew and iced coffee varieties</p>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="breakfast food">
+                    <div class="menu-item-image">
+                        <img src="images/menu/avocado_toast_1.jpg" alt="Avocado Toast">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Avocado Toast</h3>
+                        <p>Fresh avocado on artisan bread with seasonal toppings</p>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="breakfast food">
+                    <div class="menu-item-image">
+                        <img src="images/menu/croissant_2.jpg" alt="Croissants">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Fresh Croissants</h3>
+                        <p>Buttery, flaky pastries baked fresh daily</p>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="breakfast food">
+                    <div class="menu-item-image">
+                        <img src="images/gallery/food_drink_1.jpg" alt="Pancakes">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Dark Chocolate Pancakes</h3>
+                        <p>Our signature pancakes - a customer favorite</p>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="food">
+                    <div class="menu-item-image">
+                        <img src="images/gallery/food_drink_3.jpg" alt="Rice Bowl">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Kimchi Chicken Rice Bowl</h3>
+                        <p>Healthy, flavorful bowl with Korean-inspired flavors</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-footer">
+                <p>Visit us to see our full menu including egg benedict weeks, pancake club, omelet club, rice bowls, and more!</p>
+                <a href="https://whynotkaffee.shop" class="btn btn-primary" target="_blank" rel="noopener">View Full Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2 class="section-title">Gallery</h2>
+            <p class="section-subtitle">Experience our cozy atmosphere</p>
+
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="images/gallery/vibe_1.jpg" alt="Cozy interior with pink tables">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/gallery/vibe_2.jpg" alt="Cafe atmosphere">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/gallery/vibe_3.jpg" alt="Interior details">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/gallery/vibe_4.jpg" alt="Seating area">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/gallery/vibe_6.jpg" alt="Vintage decor">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/gallery/vibe_7.jpg" alt="Cozy corner">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/gallery/food_drink_1.jpg" alt="Delicious food">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/gallery/food_drink_3.jpg" alt="Menu items">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/gallery/food_drink_6.jpg" alt="Coffee and treats">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location & Hours Section -->
+    <section id="location" class="location">
+        <div class="container">
+            <div class="location-content">
+                <div class="location-info">
+                    <h2 class="section-title">Visit Us</h2>
+                    <div class="info-block">
+                        <h3>Address</h3>
+                        <p>Pohlstraße 74<br>10785 Berlin<br>Germany</p>
+                    </div>
+                    <div class="info-block">
+                        <h3>Hours</h3>
+                        <p><strong>Monday - Friday:</strong> 10:00 - 19:00<br>
+                        <strong>Saturday - Sunday:</strong> 09:00 - 19:00</p>
+                    </div>
+                    <div class="info-block">
+                        <h3>Phone</h3>
+                        <p><a href="tel:+491631693022">+49 163 1693022</a></p>
+                    </div>
+                    <div class="info-block">
+                        <h3>Website</h3>
+                        <p><a href="https://whynotkaffee.shop" target="_blank" rel="noopener">whynotkaffee.shop</a></p>
+                    </div>
+                </div>
+                <div class="location-map">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2428.5456789!2d13.3612345!3d52.5070123!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47a850f6e5f6e6e7%3A0x7c7c7c7c7c7c7c7c!2sPohlstra%C3%9Fe%2074%2C%2010785%20Berlin!5e0!3m2!1sen!2sde!4v1234567890"
+                        width="100%"
+                        height="450"
+                        style="border:0;"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="WhyNot Kaffee location map">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get in Touch</h2>
+            <p class="section-subtitle">We'd love to hear from you</p>
+
+            <form class="contact-form" id="contactForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" name="subject" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>WhyNot Kaffee</h3>
+                    <p>Authentic Vietnamese coffee and cuisine in the heart of Berlin.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <p>Pohlstraße 74, 10785 Berlin</p>
+                    <p>Phone: <a href="tel:+491631693022">+49 163 1693022</a></p>
+                    <p><a href="https://whynotkaffee.shop" target="_blank" rel="noopener">whynotkaffee.shop</a></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 WhyNot Kaffee. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
